@@ -1,0 +1,2 @@
+## Reporting a bug/issue
+To report an issue or a bug, go to https://github.com/Ruk33/vrJASS/issues and create a New Issue (green button). Please, try to provide as much information as you can. I will check it as fast as I can ^^.
