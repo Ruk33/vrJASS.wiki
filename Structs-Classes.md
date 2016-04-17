@@ -52,3 +52,13 @@ In vJASS, to override a method it must be declared as stub. This is not the case
 You can however use cast if needed
 
     set f = bar.create() cast foo
+
+## Null
+`null` can be used in place of an instance so for example
+
+    function foo takes someStruct instance
+    endfunction
+
+    call foo(null)
+
+Is valid.
