@@ -65,3 +65,14 @@ Is valid.
 
 ## Initializer
 If there is an `onInit` static method vrJASS will call it automatically at map initialization.
+
+## Array members
+Structs can contain arrays. Do keep in mind that they use Hashtable (they're not real `array`s) but have the same length limit (8191)
+
+    struct foo
+        integer array bar
+
+        method someMethod
+            set this.bar[1] = 42
+        endmethod
+    endstruct
