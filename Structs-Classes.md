@@ -1,5 +1,5 @@
 ## Structs
-Structs were one feature that I really wanted to improve.
+Structs were one feature that I really wanted to improve. They work pretty similar as they do in vJASS, but do keep in mind that they use Hashtable instead of arrays (you can avoid this by using static).
 
 ## Abstract
     abstract struct foo
