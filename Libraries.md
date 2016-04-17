@@ -26,3 +26,19 @@ If there is a function called `onInit` it will automatically get called at map i
             call BJDebugMsg("Nice!")
         endfunction
     endlibrary
+
+## Namespaces
+    library foo
+        public function bar ...
+        endfunction
+
+        public struct baz
+            public static method someMethod ...
+            endmethod
+        endstruct
+    endlibrary
+
+    call foo.bar()
+    call foo.baz.someMethod()
+
+You have to use "." (dot) in vrJASS instead of "_" (underscore).
