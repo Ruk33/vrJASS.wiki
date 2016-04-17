@@ -18,6 +18,6 @@ The final result must be:
 
 ![](http://i.imgur.com/zZRtb0E.png)
 
-When you open JassNewGen, you will notice a new option (vrJASS) in the menu. From there, you will be able to enable or disable vrJASS (you can switch from vJASS to vrJASS and viceversa):
+When you open JassNewGen, you will notice a new option (vrJASS, next to JassHelper) in the top menu. From there, you will be able to enable or disable vrJASS (you can switch from vJASS to vrJASS and viceversa):
 
 ![](http://i.imgur.com/pVwrsE7.png)
