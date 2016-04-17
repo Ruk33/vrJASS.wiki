@@ -62,3 +62,6 @@ You can however use cast if needed
     call foo(null)
 
 Is valid.
+
+## Initializer
+If there is an `onInit` static method vrJASS will call it automatically at map initialization.
