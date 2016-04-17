@@ -17,3 +17,12 @@ The `onInit` of `bar` is going to be executed first, and then `foo`.
 
 ## Visibility
 By default, all members of a library are private. The same goes for global variables.
+
+## Initializer
+If there is a function called `onInit` it will automatically get called at map initialization.
+
+    library foo // no need for 'initializer onInit'
+        function onInit
+            call BJDebugMsg("Nice!")
+        endfunction
+    endlibrary
