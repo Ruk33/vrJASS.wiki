@@ -14,3 +14,6 @@ So for example
     endlibrary
 
 The `onInit` of `bar` is going to be executed first, and then `foo`.
+
+## Visibility
+By default, all members of a library are private. The same goes for global variables.
