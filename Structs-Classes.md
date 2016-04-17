@@ -1,0 +1,44 @@
+## Structs
+Structs were one feature that I really wanted to improve.
+
+## Abstract
+    abstract struct foo
+        public method bar takes integer i returns nothing
+
+        public method someFeature takes nothing returns nothing
+            call this.bar()
+        endmethod
+    endstruct
+
+    struct baz extends foo
+        public method bar takes integer i returns nothing
+        endmethod
+    endstruct
+
+In this example, the abstract `foo` struct enforces child structs to implement a public method called `bar`. We can also create method that child structs are going to inherit (in this example, someFeature).
+
+Modules were not implemented in vrJASS since abstract structs can accomplish the same.
+
+## Override / stubs
+In vJASS, to override a method it must be declared as stub. This is not the case in vrJASS
+
+    struct foo
+        public method baz takes nothing returns nothing
+            call BJDebugMsg("foo")
+        endmethod
+    endstruct
+
+    struct bar extends foo
+        public method baz takes nothing returns nothing
+            call BJDebugMsg("bar")
+        endmethod
+    endstruct
+
+    ...
+    
+    local foo instance = foo.create()
+    call instance.baz() // prints "foo"
+    
+    set instance = bar.create()
+    call instance.baz() // prints "bar"
+
