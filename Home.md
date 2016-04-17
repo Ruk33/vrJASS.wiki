@@ -8,6 +8,8 @@ Go to your JassNewGen root path, and create a "resources" (no quotes) folder. In
 Then, create a new folder called vrjass where you are going to put this project.
 Download a version from here: https://github.com/Ruk33/vrJASS/releases
 
+After this, download a modified version of the [wehack.lua](http://www.hiveworkshop.com/forums/attachments/warcraft-editing-tools-277/152375d1455849684-vrjass-wehack.7z) file (please do a backup) and replace the one located in the root path of your JassNewGen.
+
 The final result must be:
 
 ![](http://i.imgur.com/oxCqUwH.png)
