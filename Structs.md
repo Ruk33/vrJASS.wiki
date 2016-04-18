@@ -15,7 +15,7 @@ Structs were one feature that I really wanted to improve. They work pretty simil
         endmethod
     endstruct
 
-In this example, the abstract `foo` struct enforces child structs to implement a public method called `bar`. We can also create method that child structs are going to inherit (in this example, someFeature).
+In this example, the abstract `foo` struct enforces child structs to implement a public method called `bar`. We can also create methods that child structs are going to inherit (in this example, someFeature).
 
 Modules were not implemented in vrJASS since abstract structs can accomplish the same.
 
