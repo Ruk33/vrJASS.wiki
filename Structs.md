@@ -19,6 +19,8 @@ You only have to generate an unique integer id (you can use GetHandleId if you w
         end
     end
 
+Do keep in mind that an instance equal to cero means null (not allocated).
+
 ## Abstract
     abstract struct foo
         public method bar takes integer i returns nothing
