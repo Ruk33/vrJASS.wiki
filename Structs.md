@@ -1,6 +1,24 @@
 ## Structs
 Structs were one feature that I really wanted to improve. They work pretty similar as they do in vJASS, but do keep in mind that they use Hashtable instead of arrays (you can avoid this by using static).
 
+## How to allocate/create an instance?
+You only have to generate an unique integer id (you can use GetHandleId if you want):
+
+    globals
+        integer instances = 0
+    end
+
+    function allocate returns integer
+        set instances += 1
+        return instances
+    end
+
+    struct foo
+        public static method allocate returns foo
+            return allocate() cast foo
+        end
+    end
+
 ## Abstract
     abstract struct foo
         public method bar takes integer i returns nothing
