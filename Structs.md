@@ -71,7 +71,7 @@ In vJASS, to override a method it must be declared as stub. This is not the case
     set instance = bar.create()
     call instance.baz() // prints "bar"
 
-## Typecheck
+## Typecheck / cast
     struct foo ...
     struct bar ...
 
@@ -80,7 +80,7 @@ In vJASS, to override a method it must be declared as stub. This is not the case
 
 You can however use cast if needed
 
-    set f = bar.create() cast foo
+    set f = cast bar.create() to foo
 
 ## Null
 `null` can be used in place of an instance so for example
