@@ -21,6 +21,15 @@ You only have to generate an unique integer id (you can use GetHandleId if you w
 
 Do keep in mind that an instance equal to cero means null (not allocated).
 
+## How to deallocate/destroy an instance?
+    struct foo
+        method deallocate
+            call FlushChildHashtable(vrjass_structs, cast this to integer)
+        end
+    end
+
+`vrjass_structs` is a global hashtable created by the compiler where all the data of the structs is stored.
+
 ## Abstract
     abstract struct foo
         public method bar takes integer i returns nothing
