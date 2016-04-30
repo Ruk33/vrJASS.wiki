@@ -105,3 +105,10 @@ Structs can contain arrays. Do keep in mind that they use Hashtable (they're not
             set this.bar[1] = 42
         endmethod
     endstruct
+
+## Visibility
+Struct members can be `public`, `protected` and `private`. By default, if no visibility is specified, the member will be `private`.
+
+**public:** Can be used from anywhere.
+**protected:** Can be used from child structs (inheritance).
+**private:** Can only be used where it is declared.
