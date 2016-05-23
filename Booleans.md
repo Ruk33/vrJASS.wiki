@@ -16,7 +16,7 @@
         local integer i = 0
 
         if (i) then
-            // The integer is not zero (works this real too)
+            // The integer is not zero (works with reals too)
         endif
 
         local string s = "Lorem ipsum"
