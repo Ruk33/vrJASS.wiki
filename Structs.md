@@ -15,7 +15,7 @@ You only have to generate an unique integer id (you can use GetHandleId if you w
 
     struct foo
         public static method allocate returns foo
-            return allocate() cast foo
+            return cast allocate() to foo
         end
     end
 
