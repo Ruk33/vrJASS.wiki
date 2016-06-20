@@ -2,7 +2,7 @@
 
 Operator overload works similar to vJASS with a few exceptions.
 
-- Only brackets are supported ([] and []=)
+- Only brackets are supported (`[]` and `[]=`)
 - The keyword `method` is omitted
 
 A few examples:
